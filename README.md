@@ -271,7 +271,32 @@ Full interactive glossary: https://driftcharge.com/glossary/
 
 ## Blog Resources
 
-- [How to Start a Coffee Subscription Business](https://driftcharge.com/blogs/how-to-start-a-coffee-subscription-business/) — A complete guide to launching a Shopify subscription business that retains customers past 90 days.
+| Blog Post | Description |
+|-----------|-------------|
+| [How to Start a Coffee Subscription Business That Retains Subscribers Past 90 Days](https://driftcharge.com/blogs/how-to-start-a-coffee-subscription-business/) | Complete guide to launching a Shopify coffee subscription business that retains customers |
+| [How to Start a Subscription Business on Shopify](https://driftcharge.com/blogs/how-to-start-a-subscription-business-on-shopify/) | Step-by-step guide to launching a subscription business on Shopify in 2026 |
+| [5 Best One-Click Checkout Shopify Apps for Faster Sales in 2026](https://driftcharge.com/blogs/one-click-checkout-shopify-apps/) | Top apps for streamlining the Shopify checkout experience |
+| [8 Best Trust Badges for Shopify That Actually Boost Sales in 2026](https://driftcharge.com/blogs/best-trust-badges-for-shopify-2026/) | Trust badges that increase conversions on Shopify stores |
+| [Best Shopify Checkout Optimization Apps to Boost Conversions](https://driftcharge.com/blogs/shopify-checkout-optimization-apps/) | Apps for improving Shopify checkout conversion rates |
+| [Best Shopify Apps for Black Friday and Cyber Monday to Boost Sales in 2026](https://driftcharge.com/blogs/best-shopify-apps-black-friday-cyber-monday-2026/) | Essential Shopify apps for BFCM success |
+| [Top 10 Buy Now Pay Later Apps for Shopify in 2026](https://driftcharge.com/blogs/top-10-buy-now-pay-later-apps-for-shopify-2026/) | Best BNPL payment options for Shopify merchants |
+| [Shopify Upsell and Cross-Sell Apps That Actually Boost AOV in 2026](https://driftcharge.com/blogs/shopify-upsell-and-cross-sell-apps/) | Best apps for increasing average order value on Shopify |
+| [8 Best Shopify Abandoned Cart Apps to Recover Lost Sales](https://driftcharge.com/blogs/best-shopify-abandoned-cart-apps/) | Top apps to recover abandoned carts and boost revenue |
+| [Shopify Q4 Sales 2026: Strategy and Apps for BFCM and Holidays](https://driftcharge.com/blogs/shopify-q4-sales-strategy-apps-2026/) | How to prepare your Shopify store for peak holiday season |
+| [10 Top Shopify Apps to Increase Sales](https://driftcharge.com/blogs/top-shopify-apps-to-increase-sales/) | The best free and paid Shopify apps for growing sales |
+| [8 Best Shopify Marketing Apps to Boost Your Holiday Sales in 2026](https://driftcharge.com/blogs/best-shopify-marketing-apps-bfcm-2026/) | Top marketing apps for Shopify holiday campaigns |
+| [7 Reasons for Shopify Cart Abandonment and How to Fix Them](https://driftcharge.com/blogs/7-reasons-for-shopify-cart-abandonment/) | Key reasons customers abandon carts and practical fixes |
+| [How to Convert One-Time Buyers into Long-Term Subscribers on Shopify](https://driftcharge.com/blogs/convert-one-time-buyers-to-shopify-subscribers/) | Strategies to turn one-time buyers into recurring subscribers |
+| [Why Shopify Subscription Customers Drop Off in 90 Days and How to Stop It](https://driftcharge.com/blogs/why-shopify-subscription-drop-off-in-90-days/) | Understanding and preventing early subscription churn |
+| [10 Common Shopify Subscription Mistakes That Hurt Growth](https://driftcharge.com/blogs/10-shopify-subscription-mistakes/) | Common subscription pitfalls and how to fix them |
+| [Why Meal Kit Subscription Customers Get Charged After Editing and How to Stop It](https://driftcharge.com/blogs/meal-kit-subscription-charged-after-editing/) | How to prevent unexpected charges in meal kit subscriptions |
+| [Meal Kit Subscription on Shopify: What to Build Before Your First Order Goes Out](https://driftcharge.com/blogs/start-meal-kit-subscription-business-shopify/) | Complete guide to launching a meal kit subscription business on Shopify |
+| [Boost Holiday Sales With Shopify Gift Subscriptions in 2026](https://driftcharge.com/blogs/shopify-gift-subscriptions-holiday-2026/) | How to use gift subscriptions to drive holiday revenue on Shopify |
+| [How to Reduce Post-Holiday Subscription Churn](https://driftcharge.com/blogs/reduce-post-holiday-subscription-churn/) | Strategies to protect recurring revenue after the holiday season |
+| [Holiday Subscription Templates for Shopify Stores](https://driftcharge.com/blogs/shopify-holiday-subscription-templates/) | Ready-to-use subscription templates for Shopify holiday campaigns |
+| [Retention Tips to Turn Holiday Shoppers Into Loyal Subscribers](https://driftcharge.com/blogs/holiday-buyers-to-subscribers-retention-tips/) | How to convert seasonal buyers into long-term subscribers |
+| [Holiday Ecommerce Strategy 2026](https://driftcharge.com/blogs/holiday-ecommerce-strategy-2026/) | A complete ecommerce strategy for the 2026 holiday season |
+| [5 Ways to Prepare Your Shopify Store for Holiday Season Sales](https://driftcharge.com/blogs/5-ways-to-prepare-your-shopify-store-for-holiday-sales/) | Practical steps to get your Shopify store ready for holiday sales |
 
 ---
 
